@@ -6,6 +6,20 @@ format: html
 
 ## Latest Release
 
+### Version 2.1.5 (December 2026)
+
+**Cloud Inking**
+
+-   **Keep the scale bar.** A new option, off by default, for drawings that have a metric scale bar: the model redraws it with its numbers and unit, which the standard prompt leaves out. The results go in their own folder (`_scale`). The bar is redrawn and not copied, so **check its length and its numbers against the original** before publishing
+
+## Version History
+
+### Version 2.1.4 (December 2026)
+
+**Fixes**
+
+-   **The results keep the DPI of the drawing**, in Cloud Inking, Batch Processing and Preprocessing: a drawing scanned at 300 dpi now gives an inked image at 300 dpi, with the same printed size. Before, the value was lost and many programs opened the results at 72 dpi. The pixels were never reduced: only this information was missing. If the original has no DPI value, the result has none either
+
 ### Version 2.1.3 (November 2026)
 
 **Projects**
@@ -33,8 +47,6 @@ format: html
 **Fixes**
 
 -   A batch with **FP16** failed on every drawing, without a message, after a run in full precision (the model was reused whatever the precision); this is fixed and failures are reported
-
-## Version History
 
 ### Version 2.1.2 (September 2026)
 

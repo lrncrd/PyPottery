@@ -196,11 +196,11 @@ The folder of the run contains:
     └── processing_log_<date>.txt  # settings, sizes, times and failed files
 ```
 
-Every result is a grayscale image at the original size of the drawing. If an image is smaller than the patch size, it is padded with white up to the patch size first.
+Every result is a grayscale image at the original size of the drawing, with the same DPI if the original has a DPI value. If an image is smaller than the patch size, it is padded with white up to the patch size first.
 
 # Cloud Inking (optional, beta)
 
-The *Cloud Inking* tab is a second workflow next to the local one. Instead of the fine-tuned models it sends each drawing to a general-purpose image-editing model, **GPT Image 2** by default (or any other model id of [OpenRouter](https://openrouter.ai)), and returns an ink drawing of the same size. There is no GPU and no download: you need an OpenRouter API key and some credit.
+The *Cloud Inking* tab is a second workflow next to the local one. Instead of the fine-tuned models it sends each drawing to a general-purpose image-editing model, **GPT Image 2** by default (or any other model id of [OpenRouter](https://openrouter.ai)), and returns an ink drawing of the same size and the same DPI. There is no GPU and no download: you need an OpenRouter API key and some credit.
 
 ::: {.callout-warning}
 ## Your drawings leave the computer
@@ -209,13 +209,13 @@ Each image is sent to OpenRouter and to the company that runs the model. Use the
 
 1. **API key**: paste your OpenRouter key and accept the notice.
 2. **Select the drawings** from the library, as in the local tabs.
-3. **Style**: **Fine** (small dots) or **Coarse** (larger, bolder dots).
+3. **Style**: **Fine** (small dots) or **Coarse** (larger, bolder dots). Tick **Keep the scale bar** (off by default) if your drawings have a metric scale bar: otherwise the model is told not to add any numbers. The model redraws the bar, so **check its length and its numbers against the original before publishing**.
 4. **Model**: GPT Image 2 is the only one offered by default because it gave the best results in our benchmark. *Other OpenRouter model...* accepts any model id, but models other than the recommended one were not tested and some do not accept images as input.
 5. Under **Versions, cost limit and registration**: how many **versions** to make of each drawing (1 to 4), a **cost limit** at which the run stops, and **Register the ink onto the pencil drawing** (off by default), which aligns the result with the pencil lines.
 6. Under **Reference drawing** (optional): show the model an example of the style you want. It copies the line weights and the stippling, never the shapes. You can give a pencil drawing and its inked version, one sheet with the two side by side, or **just one inked drawing to copy the style from**. In our benchmark a reference did not improve GPT Image 2 on average, and it is sent to the provider like the drawings.
 7. Under **Additional instructions** (optional): text added after the standard prompt. The standard prompt cannot be changed, and custom text makes results harder to reproduce.
 
-The button shows the estimated cost (about 0.05 $ per drawing with GPT Image 2), stays inactive until everything required is filled in and says what is missing. The run uses the same full-screen progress view, with **Stop**, and the real cost of each image is shown as it goes and saved in the log. Results are saved in `outputs/cloud/<settings>` of the project, with the style, the number of versions and, if used, the reference in the folder name. The reference of a run is kept in the project, so the run can be repeated.
+The button shows the estimated cost (about 0.05 $ per drawing with GPT Image 2), stays inactive until everything required is filled in and says what is missing. The run uses the same full-screen progress view, with **Stop**, and the real cost of each image is shown as it goes and saved in the log. Results are saved in `outputs/cloud/<settings>` of the project, with the style, the number of versions and, if used, the reference and the scale bar option in the folder name. The reference of a run is kept in the project, so the run can be repeated.
 
 # Tips
 
