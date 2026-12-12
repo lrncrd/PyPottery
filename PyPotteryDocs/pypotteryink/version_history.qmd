@@ -6,13 +6,19 @@ format: html
 
 ## Latest Release
 
+### Version 2.1.6 (December 2026)
+
+**Fixes**
+
+-   **DPI saved by Photoshop.** Some JPEG and TIFF files keep their resolution only in a block that Photoshop writes for itself: Photoshop showed 300 dpi, but the app found none and the inked version opened at 72 dpi, about four times larger. The app now reads that value first, as Photoshop does, so the result has the same DPI and the same printed size as the original. Results made before this version can be fixed in Photoshop with *Image Size*, with *Resample* off
+
+## Version History
+
 ### Version 2.1.5 (December 2026)
 
 **Cloud Inking**
 
 -   **Keep the scale bar.** A new option, off by default, for drawings that have a metric scale bar: the model redraws it with its numbers and unit, which the standard prompt leaves out. The results go in their own folder (`_scale`). The bar is redrawn and not copied, so **check its length and its numbers against the original** before publishing
-
-## Version History
 
 ### Version 2.1.4 (December 2026)
 

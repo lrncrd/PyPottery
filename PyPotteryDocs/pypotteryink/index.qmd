@@ -81,7 +81,7 @@ After that, the local workflow runs entirely on your computer, without an intern
 
 ::: {.callout-important}
 ## AI disclosure and citation
-PyPotteryInk uses generative AI to redraw archaeological drawings. If you use it in a publication, presentation or report, please state which model you used, how many drawings you processed and the version of the software, for example: *"This research utilized PyPotteryInk (version 2.1.5) for the AI-assisted translation of [number] pottery drawings. PyPotteryInk is a generative AI tool developed by Lorenzo Cardarelli (https://github.com/lrncrd/PyPotteryInk)."* The **Info** button in the app has a ready-to-copy version of this sentence with the right version number.
+PyPotteryInk uses generative AI to redraw archaeological drawings. If you use it in a publication, presentation or report, please state which model you used, how many drawings you processed and the version of the software, for example: *"This research utilized PyPotteryInk (version 2.1.6) for the AI-assisted translation of [number] pottery drawings. PyPotteryInk is a generative AI tool developed by Lorenzo Cardarelli (https://github.com/lrncrd/PyPotteryInk)."* The **Info** button in the app has a ready-to-copy version of this sentence with the right version number.
 :::
 
 ## Troubleshooting
