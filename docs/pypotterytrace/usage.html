@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -38,14 +38,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-4088c890153dbc8fe29ad691bff24de7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40391d5063e26d39fbc2f145058f188a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,11 +79,11 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -93,8 +94,7 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">PyPottery</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -122,15 +122,16 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../pypotterytrace/index.html">PyPotteryTrace</a></li><li class="breadcrumb-item"><a href="../pypotterytrace/usage.html">Using PyPotteryTrace</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../pypotterytrace/index.html">PyPotteryTrace</a></li><li class="breadcrumb-item"><a href="../pypotterytrace/usage.html">Using PyPotteryTrace</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -138,7 +139,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
@@ -155,13 +156,10 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
- <span class="menu-text">PyPotteryLens</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">PyPotteryLens</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pypotterylens/index.html" class="sidebar-item-text sidebar-link">
@@ -184,13 +182,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
- <span class="menu-text">PyPotteryScan</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">PyPotteryScan</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pypotteryscan/index.html" class="sidebar-item-text sidebar-link">
@@ -213,13 +208,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
- <span class="menu-text">PyPotteryInk</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">PyPotteryInk</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pypotteryink/index.html" class="sidebar-item-text sidebar-link">
@@ -260,13 +252,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">PyPotteryTrace</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">PyPotteryTrace</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pypotterytrace/index.html" class="sidebar-item-text sidebar-link">
@@ -295,13 +284,10 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
- <span class="menu-text">PyPotteryLayout</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">PyPotteryLayout</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pypotterylayout/index.html" class="sidebar-item-text sidebar-link">
@@ -352,7 +338,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
@@ -383,6 +369,13 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#layers-and-reference-image" id="toc-layers-and-reference-image" class="nav-link" data-scroll-target="#layers-and-reference-image">Layers and reference image</a></li>
   <li><a href="#save" id="toc-save" class="nav-link" data-scroll-target="#save">Save</a></li>
   </ul></li>
+  <li><a href="#prospect-canvas" id="toc-prospect-canvas" class="nav-link" data-scroll-target="#prospect-canvas">Prospect Canvas</a>
+  <ul class="collapse">
+  <li><a href="#shading" id="toc-shading" class="nav-link" data-scroll-target="#shading">1 Shading</a></li>
+  <li><a href="#decorations" id="toc-decorations" class="nav-link" data-scroll-target="#decorations">2 Decorations</a></li>
+  <li><a href="#handles" id="toc-handles" class="nav-link" data-scroll-target="#handles">3 Handles</a></li>
+  <li><a href="#saving" id="toc-saving" class="nav-link" data-scroll-target="#saving">Saving</a></li>
+  </ul></li>
   <li><a href="#post-processing" id="toc-post-processing" class="nav-link" data-scroll-target="#post-processing">Post-Processing</a>
   <ul class="collapse">
   <li><a href="#live-preview-studio" id="toc-live-preview-studio" class="nav-link" data-scroll-target="#live-preview-studio">Live Preview Studio</a></li>
@@ -394,9 +387,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="toc-actions"><ul class="collapse"><li><a href="https://github.com/lrncrd/PyPottery/blob/main/pypotterytrace/usage.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/lrncrd/PyPottery/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../pypotterytrace/index.html">PyPotteryTrace</a></li><li class="breadcrumb-item"><a href="../pypotterytrace/usage.html">Using PyPotteryTrace</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../pypotterytrace/index.html">PyPotteryTrace</a></li><li class="breadcrumb-item"><a href="../pypotterytrace/usage.html">Using PyPotteryTrace</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Using PyPotteryTrace</h1>
 </div>
@@ -418,7 +411,7 @@ ul.task-list li input[type="checkbox"] {
 <div style="text-align: center;">
 <p><img src="../imgs/LogoTrace.png" style="max-width: 25%; height: auto; margin-bottom: 1em;"></p>
 </div>
-<p>PyPotteryTrace converts a scanned pottery drawing into a clean, layered vector drawing. You show the model where the vessel is, it draws the outline, and the app turns that outline into SVG paths, mirrors the profile around the vessel’s axis and lets you refine the result before exporting it. This guide follows the five tabs of the app in the order you will normally use them. The <strong>Need help?</strong> button in the header (Pixel) opens this page, and the <strong>Guide</strong> button opens a short summary inside the app.</p>
+<p>PyPotteryTrace converts a scanned pottery drawing into a clean, layered vector drawing. You show the model where the vessel is, it draws the outline, and the app turns that outline into SVG paths, mirrors the profile around the vessel’s axis and lets you refine the result before exporting it. This guide follows the six tabs of the app in the order you will normally use them. The <strong>Need help?</strong> button in the header (Pixel) opens this page, and the <strong>Guide</strong> button opens a short summary inside the app.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -429,7 +422,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Projects</strong> (create one, load the drawings) → <strong>Setup</strong> (choose the SAM 2 model) → <strong>Segmentation</strong> (mark each element, set the rotation center, <em>Generate SVG</em>) → <strong>SVG Editor</strong> (refine, <em>Save Modified SVG</em>) → <strong>Post-Processing</strong> (export the whole project)</p>
+<p><strong>Projects</strong> (create one, load the drawings) → <strong>Setup</strong> (choose the SAM 2 model) → <strong>Segmentation</strong> (mark each element, set the rotation center, <em>Generate SVG</em>) → <strong>SVG Editor</strong> (refine, <em>Save Modified SVG</em>) → <strong>Prospect Canvas</strong> (shade and decorate the front view, optional) → <strong>Post-Processing</strong> (export the whole project)</p>
 </div>
 </div>
 <iframe src="../animations/coming_soon.html" name="Workflow overview" title="Animation coming soon: Workflow overview" style="width: 100%; height: 260px; border: none; overflow: hidden;" scrolling="no">
@@ -471,6 +464,18 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><strong>Layer</strong></td>
 <td>A group of paths in the SVG, one per category (for example <code>layer_Profile</code>).</td>
+</tr>
+<tr class="even">
+<td><strong>Prospect</strong></td>
+<td>The front view of the vessel. Its segmentation category is called <em>Prospectus</em>.</td>
+</tr>
+<tr class="odd">
+<td><strong>Side view</strong></td>
+<td>The section of a handle or applied part drawn next to the profile (category <em>Handle</em> or <em>Application</em>).</td>
+</tr>
+<tr class="even">
+<td><strong>Opening</strong></td>
+<td>The hole through a handle, where the hand goes.</td>
 </tr>
 </tbody>
 </table>
@@ -598,6 +603,14 @@ Tip
 <h3 class="anchored" data-anchor-id="manual-polygon">Manual Polygon</h3>
 <p>Use it when the model cannot find the shape. Click to place the vertices; to close the polygon, click on the first vertex, double-click, or press <code>Enter</code> (at least three vertices are needed). <strong>Undo Point</strong> (or <code>Backspace</code>, or <code>Esc</code>) removes the last vertex and <strong>Clear All</strong> removes all of them. The result is a <strong>manual</strong> mask, marked with a badge in the segment list.</p>
 </section>
+<section id="category-menu" class="level3">
+<h3 class="anchored" data-anchor-id="category-menu">Category menu</h3>
+<p>When a mask appears (from points, a box, a closed polygon or a suggestion), a small menu opens next to it with the categories. One click gives the segment that category and adds it, as <strong>Add Segment</strong> does. <strong>Handle</strong> is the exception: it is selected, the opening is looked for, and you add the segment yourself once the opening is right. <code>Esc</code> or a click elsewhere closes the menu; the category selector and <strong>Add Segment</strong> in the sidebar still work.</p>
+</section>
+<section id="suggest-segments" class="level3">
+<h3 class="anchored" data-anchor-id="suggest-segments">Suggest segments</h3>
+<p><strong>Suggest segments</strong> finds, without the SAM 2 model, the shapes the lines of the drawing close, and outlines them dashed with a likely category: an upright, thin shape is a <strong>Profile</strong>, a shape with a large opening a <strong>Handle</strong>, the largest of the others (with its bands joined) the <strong>Prospect</strong>. Areas already segmented are left out. Click a suggestion to make it the current mask (a manual mask, without dilation), then confirm its category in the menu. <strong>Hide suggestions</strong> or <code>Esc</code> removes them. The result is always the same for the same drawing; the rules are simple, so check the category.</p>
+</section>
 <section id="edit-mask" class="level3">
 <h3 class="anchored" data-anchor-id="edit-mask">Edit Mask</h3>
 <p>To fix a mask that is almost right, click <strong>Edit Mask</strong>. The outline becomes a polygon with draggable vertices:</p>
@@ -633,14 +646,10 @@ Important
 <ul>
 <li><strong>Category</strong>: what the element is (see the table below);</li>
 <li><strong>Element Name</strong>: optional; if you leave it empty, the app numbers the elements for you (<em>Profile 1</em>, <em>Handle 2</em>, …);</li>
-<li><strong>Export Format</strong>: <strong>Vector (SVG)</strong> traces the mask into paths; <strong>Raster (PNG)</strong> keeps it as a transparent image. The app proposes the usual choice for each category, and you can change it.</li>
+<li><strong>Export Format</strong>: <strong>Vector (SVG)</strong> traces the mask into paths; <strong>Raster (PNG)</strong> keeps it as a transparent image. The app proposes the usual choice for each category, and you can change it;</li>
+<li><strong>Opening of the handle</strong> (only for <strong>Handle</strong>): the hole through the handle, looked for automatically. <strong>Detect</strong> looks again, <strong>Click it</strong> outlines it from a click inside it, <strong>Add oval</strong> places one to reshape with <strong>Edit Mask</strong>, <strong>Remove</strong> is for a handle without opening.</li>
 </ul>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Category</th>
@@ -671,8 +680,8 @@ Important
 </tr>
 <tr class="odd">
 <td><strong>Prospectus</strong></td>
-<td>The frontal or rear view of the vessel</td>
-<td>PNG</td>
+<td>The frontal or rear view of the vessel. As SVG, only its outer border is traced: shading and decoration are made in the <a href="#prospect-canvas">Prospect Canvas</a></td>
+<td>SVG</td>
 </tr>
 <tr class="even">
 <td><strong>Decoration</strong></td>
@@ -807,7 +816,7 @@ Important
 </section>
 <section id="save" class="level2">
 <h2 class="anchored" data-anchor-id="save">Save</h2>
-<p>Under <strong>Export</strong> choose <strong>SVG Only</strong> (transparent background) or <strong>With Image</strong> (the original image is embedded behind the paths at 30% opacity), then click <strong>Save Modified SVG</strong>. The file is saved in the project, in <code>vectorized/</code>, as <code>&lt;image name&gt;_vectorized.svg</code>, and replaces the previous version. The <em>Statistics</em> box shows the number of paths and points, and how many are selected.</p>
+<p>Under <strong>Export</strong> choose <strong>SVG Only</strong> (transparent background) or <strong>With Image</strong> (the original image is embedded behind the paths at 30% opacity), then click <strong>Save Modified SVG</strong>. After that first save you can go on working: your edits are also saved by themselves a couple of seconds after you make them. The file is saved in the project, in <code>vectorized/</code>, as <code>&lt;image name&gt;_vectorized.svg</code>, and replaces the previous version. The <em>Statistics</em> box shows the number of paths and points, and how many are selected.</p>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -818,9 +827,45 @@ Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Only the drawings you have <strong>saved from the SVG Editor</strong> are available in the Post-Processing tab. Save every drawing you want to export before moving on.</p>
+<p>Only the drawings <strong>saved in the project</strong> are available in the Post-Processing tab. Edits in the SVG Editor and in the Prospect Canvas are saved by themselves, but a drawing you generated and did not change is not: click <strong>Save Modified SVG</strong> before moving on.</p>
 </div>
 </div>
+</section>
+</section>
+<section id="prospect-canvas" class="level1">
+<h1>Prospect Canvas</h1>
+<p>The <strong>Prospect Canvas</strong> shades and decorates the front view of the vessel, the <strong>Prospect</strong>, and adds handles and lugs to it. It works on the drawing open in the SVG Editor, so it is enabled together with that tab. It needs an element segmented as <strong>Prospectus</strong>. Shading and handles also need the vectorized <strong>Profile</strong> and the <strong>Rotation Center</strong>: the shading is computed from the profile revolved around the axis.</p>
+<p>The work is split into three <strong>phases</strong>, chosen at the top of the left panel (or with <code>1</code>, <code>2</code> and <code>3</code>). Each phase shows only its own controls. The <strong>Element</strong> menu above them picks what you are working on: a <strong>Prospect</strong>, or the <strong>Side view</strong> of a handle (shaded as a strap with rounded edges). With <strong>Show other elements</strong> checked, the other elements stay visible and clicking one of them makes it the current one.</p>
+<section id="shading" class="level2">
+<h2 class="anchored" data-anchor-id="shading">1 Shading</h2>
+<p>Choose <strong>None</strong>, <strong>Stipple</strong> (dots) or <strong>Tone</strong> (grey). The sliders set the <strong>Light direction</strong> and <strong>Light elevation</strong>, the <strong>Lit threshold</strong> and the <strong>Contrast</strong>, then the <strong>Dot density</strong> and <strong>Dot size</strong> (Stipple) or the <strong>Tone darkness</strong> (Tone). <strong>New dot pattern</strong> redistributes the dots, <strong>Reset shading</strong> goes back to the defaults. On a side view, <strong>Side edge rounding</strong> and <strong>Edge steepness</strong> shape the strap; <strong>Reset side edges</strong> resets them.</p>
+<p><strong>Level the top to the rim line</strong> (on by default) cuts the outline and its shading at the diameter line, and raises them to that line where the drawn top stops just below it. The traced outline stays in the file, hidden, so turning the option off brings it back. The option is greyed out when the drawing has no diameter line, or when the line is not at the top of the prospect.</p>
+<p>Fractures are left white in a drawing. The first time you pick <strong>Mark fracture</strong>, the fractures are found on the scan by themselves: the white areas, without stipple, that a break line closes off along the outline. Where a fracture runs along the outline it takes the outline itself as its border. <strong>Find fractures on the scan</strong> runs the search again, keeping those already marked. Remove a wrong one, or add one the search missed in two ways. Draw the break line across the prospect: it can start and end outside, or on the outline. When you lift the pen, the part of the line between where it first and last crosses the outline cuts off the fracture, on the side with the smaller area. Or click inside a white area closed by its break line: the area is read from the scan. A fracture gets no dots or tone. Its break line, the side that is not on the outline, is drawn like the outline, with the same line weight. Fractures are listed under the button; select one (click it, or its row) and press <code>Delete</code> to remove it. Finding the fractures and clicking a white area need the scan, so the project must be open; tracing does not.</p>
+</section>
+<section id="decorations" class="level2">
+<h2 class="anchored" data-anchor-id="decorations">2 Decorations</h2>
+<ol type="1">
+<li>Pick a <strong>Brush</strong>: <em>Lines</em> (Groove, Double groove, Wide incision, Parallel incisions), <em>Impressions</em> (Oval, Circular, Dot impressions) or <em>Applied</em> (Small bosses, Digitate cord). The preview shows it on a sample path; the sliders below change it.</li>
+<li>Pick the <strong>Path</strong>: <strong>Band</strong> (<code>B</code>, click a height: a horizontal band across the vessel), <strong>Polyline</strong> (<code>P</code>, click the vertices, double-click, right-click or <code>Enter</code> to finish), <strong>Freehand</strong> (<code>F</code>, best with a pen) or <strong>Single mark</strong> (<code>M</code>, one mark per click; impression brushes and small bosses only).</li>
+<li>Draw on the prospect. Everything is clipped to its outline.</li>
+</ol>
+<p>With <strong>Select</strong> (<code>V</code>) click a decoration to move it or drag its vertices. While a decoration is selected, the Brush panel edits <em>that</em> decoration (its title says <em>Selected</em>), and clicking another brush changes it; with nothing selected the panel sets the brush of the next one (<em>New</em>). The decorations are listed on the right; <code>Delete</code> removes the selected one.</p>
+</section>
+<section id="handles" class="level2">
+<h2 class="anchored" data-anchor-id="handles">3 Handles</h2>
+<p>Handles and lugs are built from their <strong>Side view</strong>: segment the section of the part next to the profile as <strong>Handle</strong> or <strong>Application</strong> and generate the SVG again.</p>
+<p><strong>New part</strong>: choose the <strong>Type</strong> (vertical handle, horizontal handle, lug) and its <strong>Side view</strong>, then</p>
+<ul>
+<li><strong>Trace outline</strong>: click the outline of the part on the original drawing, its two ends and its sides (it can be asymmetric). Click the first point, double-click or press <code>Enter</code> to close it.</li>
+<li><strong>Place shape</strong>: click where the part goes; a default shape is placed, to be shaped in the 3D views.</li>
+</ul>
+<p><strong>Selected part</strong>: click a part (or pick it in the list on the right) to see its own settings: its <strong>Side view</strong> (changing it rebuilds the part from the new one), the <strong>Section</strong> and the <strong>Opening</strong> of horizontal parts, and the sliders for its width, rounding, arch shading, blending into the wall and the shadow it casts. A placed shape can be turned into an outline you edit point by point with <strong>Adopt the outline from the 3D</strong>.</p>
+<p>When a part is selected, the <strong>3D views</strong> open under the canvas: the <strong>Side</strong> (or the <em>Section across</em> a horizontal part), the view <strong>From above</strong> (<em>Above / below</em> for a horizontal part, with the crest and the opening seen from both sides), and an orbit view of the vessel and the part as one surface. The slider in the middle view chooses where the section is cut; drag the points in the views to reshape the part. The cube button in the toolbar hides or shows them.</p>
+</section>
+<section id="saving" class="level2">
+<h2 class="anchored" data-anchor-id="saving">Saving</h2>
+<p>Every change is saved to the project a couple of seconds after you make it, in the same SVG the SVG Editor saves; the line under the right panel says <em>Saving…</em> and then <em>Saved ✓</em>. <code>Ctrl</code> + <code>S</code> saves at once. Reopening the drawing keeps shading, decorations and handles editable.</p>
+<p><strong>Keyboard</strong>: <code>1</code> <code>2</code> <code>3</code> phases, <code>V</code> Select, <code>H</code> or <code>Space</code> + drag Pan, <code>B</code> <code>P</code> <code>F</code> <code>M</code> paths, <code>Enter</code> finishes, <code>Esc</code> cancels or deselects, <code>Delete</code> removes the selected decoration or part, <code>Ctrl</code> + <code>Z</code> / <code>Ctrl</code> + <code>Shift</code> + <code>Z</code> (or <code>Ctrl</code> + <code>Y</code>) undo and redo.</p>
 </section>
 </section>
 <section id="post-processing" class="level1">
@@ -864,7 +909,7 @@ Important
 <li><strong>Small is usually enough.</strong> Add a few positive and negative points before switching to a bigger model.</li>
 <li><strong>Set the rotation center on every drawing</strong> that needs a mirrored profile, and place it on the vessel’s axis, not on a guess.</li>
 <li><strong>Use the right tool for each shape.</strong> Points for irregular shapes, a box for compact ones, a polygon when the model cannot find the outline.</li>
-<li><strong>Save from the SVG Editor.</strong> A drawing that you generated but did not save is not exported.</li>
+<li><strong>Save from the SVG Editor.</strong> A drawing that you generated and neither changed nor saved is not exported.</li>
 <li><strong>Keep the drawings light.</strong> Post-processing with Epsilon 0 keeps every vertex; raise it a little if the files are heavy or the lines look wobbly.</li>
 </ul>
 
@@ -1017,7 +1062,8 @@ Important
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1026,8 +1072,69 @@ Important
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1041,6 +1148,7 @@ Important
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1203,44 +1311,54 @@ Important
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1338,6 +1456,9 @@ Important
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
