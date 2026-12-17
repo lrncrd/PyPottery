@@ -9,11 +9,11 @@ toc-depth: 2
   <img src="../imgs/LogoTrace.png" style="max-width: 25%; height: auto; margin-bottom: 1em;">
 </div>
 
-PyPotteryTrace converts a scanned pottery drawing into a clean, layered vector drawing. You show the model where the vessel is, it draws the outline, and the app turns that outline into SVG paths, mirrors the profile around the vessel's axis and lets you refine the result before exporting it. This guide follows the five tabs of the app in the order you will normally use them. The **Need help?** button in the header (Pixel) opens this page, and the **Guide** button opens a short summary inside the app.
+PyPotteryTrace converts a scanned pottery drawing into a clean, layered vector drawing. You show the model where the vessel is, it draws the outline, and the app turns that outline into SVG paths, mirrors the profile around the vessel's axis and lets you refine the result before exporting it. This guide follows the six tabs of the app in the order you will normally use them. The **Need help?** button in the header (Pixel) opens this page, and the **Guide** button opens a short summary inside the app.
 
 ::: {.callout-note}
 ## The workflow at a glance
-**Projects** (create one, load the drawings) → **Setup** (choose the SAM 2 model) → **Segmentation** (mark each element, set the rotation center, *Generate SVG*) → **SVG Editor** (refine, *Save Modified SVG*) → **Post-Processing** (export the whole project)
+**Projects** (create one, load the drawings) → **Setup** (choose the SAM 2 model) → **Segmentation** (mark each element, set the rotation center, *Generate SVG*) → **SVG Editor** (refine, *Save Modified SVG*) → **Prospect Canvas** (shade and decorate the front view, optional) → **Post-Processing** (export the whole project)
 :::
 
 <iframe src="../animations/coming_soon.html" name="Workflow overview" title="Animation coming soon: Workflow overview" style="width: 100%; height: 260px; border: none; overflow: hidden;" scrolling="no"></iframe>
@@ -29,6 +29,9 @@ PyPotteryTrace converts a scanned pottery drawing into a clean, layered vector d
 | **Category** | What the element is (Profile, Handle, Decoration, ...). It decides how the segment is vectorized and drawn. |
 | **Rotation center** | A point on the vertical axis of the vessel. The profile is mirrored around it to complete the other half. |
 | **Layer** | A group of paths in the SVG, one per category (for example `layer_Profile`). |
+| **Prospect** | The front view of the vessel. Its segmentation category is called *Prospectus*. |
+| **Side view** | The section of a handle or applied part drawn next to the profile (category *Handle* or *Application*). |
+| **Opening** | The hole through a handle, where the hand goes. |
 
 # Projects
 
@@ -108,6 +111,14 @@ Drag a box around the object. It is quicker than points for large, compact shape
 
 Use it when the model cannot find the shape. Click to place the vertices; to close the polygon, click on the first vertex, double-click, or press `Enter` (at least three vertices are needed). **Undo Point** (or `Backspace`, or `Esc`) removes the last vertex and **Clear All** removes all of them. The result is a **manual** mask, marked with a badge in the segment list.
 
+### Category menu
+
+When a mask appears (from points, a box, a closed polygon or a suggestion), a small menu opens next to it with the categories. One click gives the segment that category and adds it, as **Add Segment** does. **Handle** is the exception: it is selected, the opening is looked for, and you add the segment yourself once the opening is right. `Esc` or a click elsewhere closes the menu; the category selector and **Add Segment** in the sidebar still work.
+
+### Suggest segments
+
+**Suggest segments** finds, without the SAM 2 model, the shapes the lines of the drawing close, and outlines them dashed with a likely category: an upright, thin shape is a **Profile**, a shape with a large opening a **Handle**, the largest of the others (with its bands joined) the **Prospect**. Areas already segmented are left out. Click a suggestion to make it the current mask (a manual mask, without dilation), then confirm its category in the menu. **Hide suggestions** or `Esc` removes them. The result is always the same for the same drawing; the rules are simple, so check the category.
+
 ### Edit Mask
 
 To fix a mask that is almost right, click **Edit Mask**. The outline becomes a polygon with draggable vertices:
@@ -133,7 +144,8 @@ Once you have a mask you are happy with, describe it in the **Category** panel a
 
 - **Category**: what the element is (see the table below);
 - **Element Name**: optional; if you leave it empty, the app numbers the elements for you (*Profile 1*, *Handle 2*, ...);
-- **Export Format**: **Vector (SVG)** traces the mask into paths; **Raster (PNG)** keeps it as a transparent image. The app proposes the usual choice for each category, and you can change it.
+- **Export Format**: **Vector (SVG)** traces the mask into paths; **Raster (PNG)** keeps it as a transparent image. The app proposes the usual choice for each category, and you can change it;
+- **Opening of the handle** (only for **Handle**): the hole through the handle, looked for automatically. **Detect** looks again, **Click it** outlines it from a click inside it, **Add oval** places one to reshape with **Edit Mask**, **Remove** is for a handle without opening.
 
 | Category | What it is | Default format |
 |---|---|---|
@@ -141,7 +153,7 @@ Once you have a mask you are happy with, describe it in the **Category** panel a
 | **Application** | Applied elements (spouts, lugs, applied bands) | SVG |
 | **Running element** | Continuous patterns along the profile: ridges, grooves, bands | SVG |
 | **Handle** | Handles and attachments | PNG |
-| **Prospectus** | The frontal or rear view of the vessel | PNG |
+| **Prospectus** | The frontal or rear view of the vessel. As SVG, only its outer border is traced: shading and decoration are made in the [Prospect Canvas](#prospect-canvas) | SVG |
 | **Decoration** | Painted or incised decoration on the surface | PNG |
 | **Detail** | A specific area of interest | PNG |
 
@@ -211,11 +223,52 @@ Click **Add Reference Image** to place the original drawing under the vectors an
 
 ## Save
 
-Under **Export** choose **SVG Only** (transparent background) or **With Image** (the original image is embedded behind the paths at 30% opacity), then click **Save Modified SVG**. The file is saved in the project, in `vectorized/`, as `<image name>_vectorized.svg`, and replaces the previous version. The *Statistics* box shows the number of paths and points, and how many are selected.
+Under **Export** choose **SVG Only** (transparent background) or **With Image** (the original image is embedded behind the paths at 30% opacity), then click **Save Modified SVG**. After that first save you can go on working: your edits are also saved by themselves a couple of seconds after you make them. The file is saved in the project, in `vectorized/`, as `<image name>_vectorized.svg`, and replaces the previous version. The *Statistics* box shows the number of paths and points, and how many are selected.
 
 ::: {.callout-important}
-Only the drawings you have **saved from the SVG Editor** are available in the Post-Processing tab. Save every drawing you want to export before moving on.
+Only the drawings **saved in the project** are available in the Post-Processing tab. Edits in the SVG Editor and in the Prospect Canvas are saved by themselves, but a drawing you generated and did not change is not: click **Save Modified SVG** before moving on.
 :::
+
+# Prospect Canvas
+
+The **Prospect Canvas** shades and decorates the front view of the vessel, the **Prospect**, and adds handles and lugs to it. It works on the drawing open in the SVG Editor, so it is enabled together with that tab. It needs an element segmented as **Prospectus**. Shading and handles also need the vectorized **Profile** and the **Rotation Center**: the shading is computed from the profile revolved around the axis.
+
+The work is split into three **phases**, chosen at the top of the left panel (or with `1`, `2` and `3`). Each phase shows only its own controls. The **Element** menu above them picks what you are working on: a **Prospect**, or the **Side view** of a handle (shaded as a strap with rounded edges). With **Show other elements** checked, the other elements stay visible and clicking one of them makes it the current one.
+
+## 1 Shading
+
+Choose **None**, **Stipple** (dots) or **Tone** (grey). The sliders set the **Light direction** and **Light elevation**, the **Lit threshold** and the **Contrast**, then the **Dot density** and **Dot size** (Stipple) or the **Tone darkness** (Tone). **New dot pattern** redistributes the dots, **Reset shading** goes back to the defaults. On a side view, **Side edge rounding** and **Edge steepness** shape the strap; **Reset side edges** resets them.
+
+**Level the top to the rim line** (on by default) cuts the outline and its shading at the diameter line, and raises them to that line where the drawn top stops just below it. The traced outline stays in the file, hidden, so turning the option off brings it back. The option is greyed out when the drawing has no diameter line, or when the line is not at the top of the prospect.
+
+Fractures are left white in a drawing. The first time you pick **Mark fracture**, the fractures are found on the scan by themselves: the white areas, without stipple, that a break line closes off along the outline. Where a fracture runs along the outline it takes the outline itself as its border. **Find fractures on the scan** runs the search again, keeping those already marked. Remove a wrong one, or add one the search missed in two ways. Draw the break line across the prospect: it can start and end outside, or on the outline. When you lift the pen, the part of the line between where it first and last crosses the outline cuts off the fracture, on the side with the smaller area. Or click inside a white area closed by its break line: the area is read from the scan. A fracture gets no dots or tone. Its break line, the side that is not on the outline, is drawn like the outline, with the same line weight. Fractures are listed under the button; select one (click it, or its row) and press `Delete` to remove it. Finding the fractures and clicking a white area need the scan, so the project must be open; tracing does not.
+
+## 2 Decorations
+
+1. Pick a **Brush**: *Lines* (Groove, Double groove, Wide incision, Parallel incisions), *Impressions* (Oval, Circular, Dot impressions) or *Applied* (Small bosses, Digitate cord). The preview shows it on a sample path; the sliders below change it.
+2. Pick the **Path**: **Band** (`B`, click a height: a horizontal band across the vessel), **Polyline** (`P`, click the vertices, double-click, right-click or `Enter` to finish), **Freehand** (`F`, best with a pen) or **Single mark** (`M`, one mark per click; impression brushes and small bosses only).
+3. Draw on the prospect. Everything is clipped to its outline.
+
+With **Select** (`V`) click a decoration to move it or drag its vertices. While a decoration is selected, the Brush panel edits *that* decoration (its title says *Selected*), and clicking another brush changes it; with nothing selected the panel sets the brush of the next one (*New*). The decorations are listed on the right; `Delete` removes the selected one.
+
+## 3 Handles
+
+Handles and lugs are built from their **Side view**: segment the section of the part next to the profile as **Handle** or **Application** and generate the SVG again.
+
+**New part**: choose the **Type** (vertical handle, horizontal handle, lug) and its **Side view**, then
+
+- **Trace outline**: click the outline of the part on the original drawing, its two ends and its sides (it can be asymmetric). Click the first point, double-click or press `Enter` to close it.
+- **Place shape**: click where the part goes; a default shape is placed, to be shaped in the 3D views.
+
+**Selected part**: click a part (or pick it in the list on the right) to see its own settings: its **Side view** (changing it rebuilds the part from the new one), the **Section** and the **Opening** of horizontal parts, and the sliders for its width, rounding, arch shading, blending into the wall and the shadow it casts. A placed shape can be turned into an outline you edit point by point with **Adopt the outline from the 3D**.
+
+When a part is selected, the **3D views** open under the canvas: the **Side** (or the *Section across* a horizontal part), the view **From above** (*Above / below* for a horizontal part, with the crest and the opening seen from both sides), and an orbit view of the vessel and the part as one surface. The slider in the middle view chooses where the section is cut; drag the points in the views to reshape the part. The cube button in the toolbar hides or shows them.
+
+## Saving
+
+Every change is saved to the project a couple of seconds after you make it, in the same SVG the SVG Editor saves; the line under the right panel says *Saving…* and then *Saved ✓*. `Ctrl` + `S` saves at once. Reopening the drawing keeps shading, decorations and handles editable.
+
+**Keyboard**: `1` `2` `3` phases, `V` Select, `H` or `Space` + drag Pan, `B` `P` `F` `M` paths, `Enter` finishes, `Esc` cancels or deselects, `Delete` removes the selected decoration or part, `Ctrl` + `Z` / `Ctrl` + `Shift` + `Z` (or `Ctrl` + `Y`) undo and redo.
 
 # Post-Processing
 
@@ -255,5 +308,5 @@ The files keep the name of the original image (the `_vectorized` ending is remov
 - **Small is usually enough.** Add a few positive and negative points before switching to a bigger model.
 - **Set the rotation center on every drawing** that needs a mirrored profile, and place it on the vessel's axis, not on a guess.
 - **Use the right tool for each shape.** Points for irregular shapes, a box for compact ones, a polygon when the model cannot find the outline.
-- **Save from the SVG Editor.** A drawing that you generated but did not save is not exported.
+- **Save from the SVG Editor.** A drawing that you generated and neither changed nor saved is not exported.
 - **Keep the drawings light.** Post-processing with Epsilon 0 keeps every vertex; raise it a little if the files are heavy or the lines look wobbly.

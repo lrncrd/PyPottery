@@ -28,7 +28,7 @@ Each segmented element is assigned a category, which decides how it is vectorize
 
 The widths above are the ones the vectorizer writes into the SVG. Only **Profile** and **Running_Element** are mirrored around the rotation center, and only when one is set; all other categories use standard vectorization. In the Post-Processing tab the stroke widths are set again for the export, with their own defaults (see [Using PyPotteryTrace](usage.qmd#post-processing)).
 
-Every segment is either traced into paths (**SVG**) or kept as a transparent image (**PNG**). The default is SVG for Profile, Application and Running_Element, and PNG for the other categories; it can be changed for each segment.
+Every segment is either traced into paths (**SVG**) or kept as a transparent image (**PNG**). The default is SVG for Profile, Application, Running_Element and Prospectus, and PNG for the other categories; it can be changed for each segment. For **Prospectus**, **Handle** and **Application** only the outer border is traced (with the openings, for the last two): the shading and the decoration of the front view are made in the [Prospect Canvas](usage.qmd#prospect-canvas).
 
 ## Mirroring and Connection Logic
 

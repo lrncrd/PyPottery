@@ -6,6 +6,36 @@ format: html
 
 ## Latest Release
 
+### Version 0.1.3 (December 2026)
+
+**Prospect Canvas (new tab)**
+
+-   Shades and decorates the front view of the vessel, in three phases: **Shading**, **Decorations** and **Handles**. Everything is saved by itself in the SVG of the drawing and stays editable
+-   **Shading** computed from the profile revolved around the axis, as stippling or grey tone, with light direction, contrast, dot density and dot size
+-   **Fractures** stay white: they are found on the scan, and you can add one by drawing its break line across the prospect or by clicking a white area. The break line is drawn like the outline
+-   **Level the top to the rim line**: the top of the prospect is cut straight at the diameter line
+-   **Decorations** with brushes (grooves, incisions, impressions, bosses, digitate cord) along a band, a polyline, a freehand line or as single marks, with adjustable irregularity
+-   **Handles and lugs** built from their side view, with linked 3D views to check and reshape them
+
+**Segmentation**
+
+-   **Category menu** next to a new mask: one click gives the category and adds the segment
+-   **Suggest segments** proposes the closed shapes of the drawing with a likely category, without the SAM 2 model
+-   The **opening of a handle** is found automatically, and can be corrected by hand
+-   **Prospectus** segments are now vectorized (SVG) by default, and only their outer border is traced: shading and decoration are made in the Prospect Canvas. Choose *Raster (PNG)* to keep the drawn front view as an image
+
+**SVG Editor**
+
+-   Edits are saved in the project by themselves, a couple of seconds after you make them
+
+**Fixes**
+
+-   A handle or an applied part next to the profile no longer crosses it: along the wall it takes the line of the profile
+-   Changing the category of a segment also changes its color on the drawing
+-   The icons of the *Create New Project* window no longer overflow their boxes
+
+## Version History
+
 ### Version 0.1.2 (September 2026)
 
 **Interface**
@@ -47,8 +77,6 @@ format: html
 -   The app listens only on the local computer (`127.0.0.1`), as the other PyPottery applications do
 -   The app shuts down by itself a few seconds after you close its browser tab
 -   Console messages are written as UTF-8 on Windows, and crashes are reported with a timestamp and the name of the thread that failed, which makes problems easier to diagnose
-
-## Version History
 
 ### Earlier versions (0.1.0 and 0.1.1)
 

@@ -28,7 +28,8 @@ toc: true
 2.  **Choose a SAM 2 model**, from the fastest to the most precise.
 3.  **Segment** every element of a drawing (profile, handle, decoration, ...) with clicks, a box or a hand-drawn polygon, and set the vessel's **rotation center**.
 4.  **Edit the SVG**: move points, add or delete them, and draw the missing part of a fractured profile with a continuation line.
-5.  **Post-process and export** all the drawings of the project in one go, as SVG, PNG or JPG, with the line weights of your publication.
+5.  **Shade and decorate the front view** in the **Prospect Canvas**, and add handles and lugs to it (optional).
+6.  **Post-process and export** all the drawings of the project in one go, as SVG, PNG or JPG, with the line weights of your publication.
 
 ## Install
 
@@ -92,7 +93,7 @@ With the launcher, updates are handled for you. From source, pull the latest cod
 
 ## Next step
 
-Head to the [Usage guide](usage.qmd) for a walkthrough of the five tabs.
+Head to the [Usage guide](usage.qmd) for a walkthrough of the six tabs.
 
 
 ## Contributors
